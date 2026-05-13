@@ -20,19 +20,6 @@ This tool allows users to manage, store, and generate passwords efficiently.
 
 ---
 
-## 🧩 Project Structure
-COYOCA_EFREN_FINALPROJECT/
-├── data/                 # Directory for the passwords.json file
-├── src/                  # Contains all Python source files
-│   ├── main.py           # Application entry point
-│   ├── password_manager.py # Main system logic and operations
-│   ├── storage.py        # Logic for JSON data handling
-│   ├── models.py         # Data structures and classes
-│   └── utils.py          # Helper functions
-└── README.md             # Project documentation
-
----
-
 ## 💻 Simple CLI Menu
 SecureVault Password Manager
 ------------------------------
@@ -48,7 +35,8 @@ Enter your choice: _
 <img width="293" height="355" alt="Screenshot 2026-05-13 134301" src="https://github.com/user-attachments/assets/7b00c495-3ce8-4b03-aacf-963f506736a7" />
 
 🎥 Demonstration Video (10–15 mins)
-Watch the full walkthrough of SecureVault CLI in action:(yt link)
+Watch the full walkthrough of SecureVault CLI in action:
 👉 SecureVault CLI - Password Manager Demo 
+(https://youtu.be/QT66vo_8ce0)
 
 
