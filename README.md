@@ -43,8 +43,8 @@ SecureVault Password Manager
 5. Delete Password
 6. Generate Password
 7. Exit
-
 Enter your choice: _
+
 <img width="293" height="355" alt="Screenshot 2026-05-13 134301" src="https://github.com/user-attachments/assets/7b00c495-3ce8-4b03-aacf-963f506736a7" />
 
 🎥 Demonstration Video (10–15 mins)
